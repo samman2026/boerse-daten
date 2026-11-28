@@ -1,6 +1,6 @@
 {
- "abgerufen_zuerich": "28.11.2026 08:32",
- "abgerufen_utc": "2026-11-28T07:32:02.738844+00:00",
+ "abgerufen_zuerich": "28.11.2026 17:47",
+ "abgerufen_utc": "2026-11-28T16:47:12.951301+00:00",
  "quelle": "Yahoo Finance (verzoegert)",
  "titel": {
   "SMI": {
@@ -24,8 +24,8 @@
    "zeit_utc": "2026-11-27T16:25:00+00:00",
    "vortag": 151.339996,
    "veraenderung_prozent": 0.33,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 152.139999,
+   "tagestief": 150.979996,
    "hoch_schluss_1j": 154.899994,
    "rueckgang_vom_hoch_prozent": 1.98
   },
@@ -37,8 +37,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 87.650002,
    "veraenderung_prozent": -0.06,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 87.870003,
+   "tagestief": 86.510002,
    "hoch_schluss_1j": 88.120003,
    "rueckgang_vom_hoch_prozent": 0.59
   },
@@ -50,8 +50,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 128.240005,
    "veraenderung_prozent": 0.5,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 129.020004,
+   "tagestief": 127.279999,
    "hoch_schluss_1j": 135.759995,
    "rueckgang_vom_hoch_prozent": 5.07
   },
@@ -68,8 +68,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 37.529999,
    "veraenderung_prozent": 1.71,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 38.27,
+   "tagestief": 38.0,
    "hoch_schluss_1j": 45.0,
    "rueckgang_vom_hoch_prozent": 15.18
   },
@@ -81,8 +81,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 171.949997,
    "veraenderung_prozent": 1.74,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 175.5,
+   "tagestief": 172.699997,
    "hoch_schluss_1j": 200.800003,
    "rueckgang_vom_hoch_prozent": 12.87
   },
@@ -94,8 +94,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 65.239998,
    "veraenderung_prozent": 0.83,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 67.120003,
+   "tagestief": 65.360001,
    "hoch_schluss_1j": 88.559998,
    "rueckgang_vom_hoch_prozent": 25.72
   },
@@ -107,8 +107,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 645.200012,
    "veraenderung_prozent": 0.56,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 649.799988,
+   "tagestief": 645.599976,
    "hoch_schluss_1j": 658.599976,
    "rueckgang_vom_hoch_prozent": 1.49
   },
@@ -128,15 +128,15 @@
   "XRP_EUR": {
    "name": "XRP_EUR",
    "ticker": "XRP-EUR",
-   "kurs": 0.8637,
-   "zeit_zuerich": "28.11.2026 08:30",
-   "zeit_utc": "2026-11-28T07:30:00+00:00",
+   "kurs": 0.8602,
+   "zeit_zuerich": "28.11.2026 17:45",
+   "zeit_utc": "2026-11-28T16:45:00+00:00",
    "vortag": 0.866187,
-   "veraenderung_prozent": -0.29,
+   "veraenderung_prozent": -0.69,
    "tageshoch": 0.871687,
-   "tagestief": 0.860867,
+   "tagestief": 0.852789,
    "hoch_schluss_1j": 2.005008,
-   "rueckgang_vom_hoch_prozent": 56.92
+   "rueckgang_vom_hoch_prozent": 57.1
   },
   "EURCHF": {
    "name": "EURCHF",
@@ -219,7 +219,7 @@
   "Gold": {
    "name": "Gold",
    "ticker": "GC=F",
-   "kurs": 3674.600098,
+   "kurs": 3674.699951,
    "zeit_zuerich": "27.11.2026 18:55",
    "zeit_utc": "2026-11-27T17:55:00+00:00",
    "vortag": 3535.800049,
@@ -232,15 +232,15 @@
   "Bitcoin_USD": {
    "name": "Bitcoin_USD",
    "ticker": "BTC-USD",
-   "kurs": 59647.050781,
-   "zeit_zuerich": "28.11.2026 08:30",
-   "zeit_utc": "2026-11-28T07:30:00+00:00",
+   "kurs": 59601.609375,
+   "zeit_zuerich": "28.11.2026 17:45",
+   "zeit_utc": "2026-11-28T16:45:00+00:00",
    "vortag": 59866.371094,
-   "veraenderung_prozent": -0.37,
+   "veraenderung_prozent": -0.44,
    "tageshoch": 60164.191406,
-   "tagestief": 59494.882812,
+   "tagestief": 58906.445312,
    "hoch_schluss_1j": 96929.328125,
-   "rueckgang_vom_hoch_prozent": 38.46
+   "rueckgang_vom_hoch_prozent": 38.51
   },
   "DAX": {
    "name": "DAX",
@@ -302,8 +302,8 @@
    "zeit_utc": "2026-11-27T12:15:00+00:00",
    "vortag": 0.578,
    "veraenderung_prozent": 2.08,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 0.59,
+   "tagestief": 0.59,
    "hoch_schluss_1j": 1.52,
    "rueckgang_vom_hoch_prozent": 61.18
   },
@@ -315,8 +315,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 86800.0,
    "veraenderung_prozent": -1.61,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 86300.0,
+   "tagestief": 85200.0,
    "hoch_schluss_1j": 128600.0,
    "rueckgang_vom_hoch_prozent": 33.59
   },
@@ -328,8 +328,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 638.599976,
    "veraenderung_prozent": 2.47,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 655.799988,
+   "tagestief": 643.599976,
    "hoch_schluss_1j": 1096.0,
    "rueckgang_vom_hoch_prozent": 40.29
   },
@@ -341,8 +341,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 189.899994,
    "veraenderung_prozent": 1.34,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 192.550003,
+   "tagestief": 189.449997,
    "hoch_schluss_1j": 195.5,
    "rueckgang_vom_hoch_prozent": 1.56
   },
@@ -354,8 +354,8 @@
    "zeit_utc": "2026-11-27T16:15:00+00:00",
    "vortag": 972.799988,
    "veraenderung_prozent": 0.19,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 976.0,
+   "tagestief": 969.599976,
    "hoch_schluss_1j": 994.0,
    "rueckgang_vom_hoch_prozent": 1.95
   },
@@ -367,8 +367,8 @@
    "zeit_utc": "2026-11-27T16:25:00+00:00",
    "vortag": 765.700012,
    "veraenderung_prozent": 3.71,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 814.0,
+   "tagestief": 777.5,
    "hoch_schluss_1j": 1920.0,
    "rueckgang_vom_hoch_prozent": 58.64
   },
@@ -380,8 +380,8 @@
    "zeit_utc": "2026-11-27T16:25:00+00:00",
    "vortag": 79.379997,
    "veraenderung_prozent": 4.89,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 84.199997,
+   "tagestief": 80.260002,
    "hoch_schluss_1j": 96.080002,
    "rueckgang_vom_hoch_prozent": 13.34
   },
@@ -427,15 +427,15 @@
   "Ethereum_EUR": {
    "name": "Ethereum_EUR",
    "ticker": "ETH-EUR",
-   "kurs": 1514.72998,
-   "zeit_zuerich": "28.11.2026 08:30",
-   "zeit_utc": "2026-11-28T07:30:00+00:00",
+   "kurs": 1513.670044,
+   "zeit_zuerich": "28.11.2026 17:45",
+   "zeit_utc": "2026-11-28T16:45:00+00:00",
    "vortag": 1517.731812,
-   "veraenderung_prozent": -0.2,
+   "veraenderung_prozent": -0.27,
    "tageshoch": 1525.107788,
-   "tagestief": 1507.419922,
+   "tagestief": 1493.100098,
    "hoch_schluss_1j": 2880.821045,
-   "rueckgang_vom_hoch_prozent": 47.42
+   "rueckgang_vom_hoch_prozent": 47.46
   }
  }
 }
