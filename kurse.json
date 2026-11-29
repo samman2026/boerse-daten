@@ -1,6 +1,6 @@
 {
- "abgerufen_zuerich": "29.11.2026 14:11",
- "abgerufen_utc": "2026-11-29T13:11:48.670892+00:00",
+ "abgerufen_zuerich": "29.11.2026 22:39",
+ "abgerufen_utc": "2026-11-29T21:39:31.904068+00:00",
  "quelle": "Yahoo Finance (verzoegert)",
  "titel": {
   "SMI": {
@@ -128,15 +128,15 @@
   "XRP_EUR": {
    "name": "XRP_EUR",
    "ticker": "XRP-EUR",
-   "kurs": 0.8469,
-   "zeit_zuerich": "29.11.2026 14:10",
-   "zeit_utc": "2026-11-29T13:10:00+00:00",
+   "kurs": 0.8505,
+   "zeit_zuerich": "29.11.2026 22:35",
+   "zeit_utc": "2026-11-29T21:35:00+00:00",
    "vortag": 0.857831,
-   "veraenderung_prozent": -1.27,
-   "tageshoch": 0.85807,
+   "veraenderung_prozent": -0.85,
+   "tageshoch": 0.867846,
    "tagestief": 0.835999,
    "hoch_schluss_1j": 2.005008,
-   "rueckgang_vom_hoch_prozent": 57.76
+   "rueckgang_vom_hoch_prozent": 57.58
   },
   "EURCHF": {
    "name": "EURCHF",
@@ -232,15 +232,15 @@
   "Bitcoin_USD": {
    "name": "Bitcoin_USD",
    "ticker": "BTC-USD",
-   "kurs": 58824.019531,
-   "zeit_zuerich": "29.11.2026 14:10",
-   "zeit_utc": "2026-11-29T13:10:00+00:00",
+   "kurs": 59293.53125,
+   "zeit_zuerich": "29.11.2026 22:35",
+   "zeit_utc": "2026-11-29T21:35:00+00:00",
    "vortag": 59321.421875,
-   "veraenderung_prozent": -0.84,
-   "tageshoch": 59547.851562,
+   "veraenderung_prozent": -0.05,
+   "tageshoch": 60699.03125,
    "tagestief": 58273.097656,
    "hoch_schluss_1j": 96929.328125,
-   "rueckgang_vom_hoch_prozent": 39.31
+   "rueckgang_vom_hoch_prozent": 38.83
   },
   "DAX": {
    "name": "DAX",
@@ -427,15 +427,15 @@
   "Ethereum_EUR": {
    "name": "Ethereum_EUR",
    "ticker": "ETH-EUR",
-   "kurs": 1493.819946,
-   "zeit_zuerich": "29.11.2026 14:10",
-   "zeit_utc": "2026-11-29T13:10:00+00:00",
+   "kurs": 1495.420044,
+   "zeit_zuerich": "29.11.2026 22:35",
+   "zeit_utc": "2026-11-29T21:35:00+00:00",
    "vortag": 1503.688477,
-   "veraenderung_prozent": -0.66,
-   "tageshoch": 1508.654541,
+   "veraenderung_prozent": -0.55,
+   "tageshoch": 1528.252686,
    "tagestief": 1465.09668,
    "hoch_schluss_1j": 2880.821045,
-   "rueckgang_vom_hoch_prozent": 48.15
+   "rueckgang_vom_hoch_prozent": 48.09
   }
  }
 }
