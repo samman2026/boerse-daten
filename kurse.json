@@ -1,6 +1,6 @@
 {
- "abgerufen_zuerich": "05.12.2026 18:01",
- "abgerufen_utc": "2026-12-05T17:01:48.579520+00:00",
+ "abgerufen_zuerich": "06.12.2026 00:05",
+ "abgerufen_utc": "2026-12-05T23:05:26.837087+00:00",
  "quelle": "Yahoo Finance (verzoegert)",
  "titel": {
   "SMI": {
@@ -128,15 +128,15 @@
   "XRP_EUR": {
    "name": "XRP_EUR",
    "ticker": "XRP-EUR",
-   "kurs": 0.6757,
-   "zeit_zuerich": "05.12.2026 18:00",
-   "zeit_utc": "2026-12-05T17:00:00+00:00",
+   "kurs": 0.674,
+   "zeit_zuerich": "06.12.2026 00:05",
+   "zeit_utc": "2026-12-05T23:05:00+00:00",
    "vortag": 0.677902,
-   "veraenderung_prozent": -0.32,
+   "veraenderung_prozent": -0.58,
    "tageshoch": 0.70258,
    "tagestief": 0.651538,
    "hoch_schluss_1j": 2.005008,
-   "rueckgang_vom_hoch_prozent": 66.3
+   "rueckgang_vom_hoch_prozent": 66.38
   },
   "EURCHF": {
    "name": "EURCHF",
@@ -232,15 +232,15 @@
   "Bitcoin_USD": {
    "name": "Bitcoin_USD",
    "ticker": "BTC-USD",
-   "kurs": 43309.761719,
-   "zeit_zuerich": "05.12.2026 18:00",
-   "zeit_utc": "2026-12-05T17:00:00+00:00",
+   "kurs": 42869.46875,
+   "zeit_zuerich": "06.12.2026 00:05",
+   "zeit_utc": "2026-12-05T23:05:00+00:00",
    "vortag": 45358.289062,
-   "veraenderung_prozent": -4.52,
+   "veraenderung_prozent": -5.49,
    "tageshoch": 45419.410156,
    "tagestief": 41185.410156,
    "hoch_schluss_1j": 96929.328125,
-   "rueckgang_vom_hoch_prozent": 55.32
+   "rueckgang_vom_hoch_prozent": 55.77
   },
   "DAX": {
    "name": "DAX",
@@ -427,15 +427,15 @@
   "Ethereum_EUR": {
    "name": "Ethereum_EUR",
    "ticker": "ETH-EUR",
-   "kurs": 1215.920044,
-   "zeit_zuerich": "05.12.2026 18:00",
-   "zeit_utc": "2026-12-05T17:00:00+00:00",
+   "kurs": 1221.420044,
+   "zeit_zuerich": "06.12.2026 00:05",
+   "zeit_utc": "2026-12-05T23:05:00+00:00",
    "vortag": 1304.048462,
-   "veraenderung_prozent": -6.76,
+   "veraenderung_prozent": -6.34,
    "tageshoch": 1313.026978,
    "tagestief": 1166.324951,
    "hoch_schluss_1j": 2880.821045,
-   "rueckgang_vom_hoch_prozent": 57.79
+   "rueckgang_vom_hoch_prozent": 57.6
   }
  }
 }
