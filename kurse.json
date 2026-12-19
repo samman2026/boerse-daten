@@ -1,6 +1,6 @@
 {
- "abgerufen_zuerich": "19.12.2026 11:37",
- "abgerufen_utc": "2026-12-19T10:37:36.340639+00:00",
+ "abgerufen_zuerich": "19.12.2026 16:47",
+ "abgerufen_utc": "2026-12-19T15:47:58.269461+00:00",
  "quelle": "Yahoo Finance (verzoegert)",
  "titel": {
   "SMI": {
@@ -128,15 +128,15 @@
   "XRP_EUR": {
    "name": "XRP_EUR",
    "ticker": "XRP-EUR",
-   "kurs": 0.7463,
-   "zeit_zuerich": "19.12.2026 11:35",
-   "zeit_utc": "2026-12-19T10:35:00+00:00",
+   "kurs": 0.7482,
+   "zeit_zuerich": "19.12.2026 16:45",
+   "zeit_utc": "2026-12-19T15:45:00+00:00",
    "vortag": 0.721406,
-   "veraenderung_prozent": 3.45,
+   "veraenderung_prozent": 3.71,
    "tageshoch": 0.751199,
    "tagestief": 0.721406,
    "hoch_schluss_1j": 2.005008,
-   "rueckgang_vom_hoch_prozent": 62.78
+   "rueckgang_vom_hoch_prozent": 62.68
   },
   "EURCHF": {
    "name": "EURCHF",
@@ -232,15 +232,15 @@
   "Bitcoin_USD": {
    "name": "Bitcoin_USD",
    "ticker": "BTC-USD",
-   "kurs": 46966.269531,
-   "zeit_zuerich": "19.12.2026 11:35",
-   "zeit_utc": "2026-12-19T10:35:00+00:00",
+   "kurs": 47344.648438,
+   "zeit_zuerich": "19.12.2026 16:45",
+   "zeit_utc": "2026-12-19T15:45:00+00:00",
    "vortag": 45702.828125,
-   "veraenderung_prozent": 2.76,
-   "tageshoch": 47369.988281,
+   "veraenderung_prozent": 3.59,
+   "tageshoch": 47388.988281,
    "tagestief": 45702.730469,
    "hoch_schluss_1j": 96929.328125,
-   "rueckgang_vom_hoch_prozent": 51.55
+   "rueckgang_vom_hoch_prozent": 51.16
   },
   "DAX": {
    "name": "DAX",
@@ -414,28 +414,28 @@
   "Tesla": {
    "name": "Tesla",
    "ticker": "TSLA",
-   "kurs": 393.329987,
+   "kurs": 393.424988,
    "zeit_zuerich": "18.12.2026 21:55",
    "zeit_utc": "2026-12-18T20:55:00+00:00",
    "vortag": 376.029999,
-   "veraenderung_prozent": 4.6,
+   "veraenderung_prozent": 4.63,
    "tageshoch": 393.820007,
    "tagestief": 374.589996,
    "hoch_schluss_1j": 488.730011,
-   "rueckgang_vom_hoch_prozent": 19.52
+   "rueckgang_vom_hoch_prozent": 19.5
   },
   "Ethereum_EUR": {
    "name": "Ethereum_EUR",
    "ticker": "ETH-EUR",
-   "kurs": 1466.47998,
-   "zeit_zuerich": "19.12.2026 11:35",
-   "zeit_utc": "2026-12-19T10:35:00+00:00",
+   "kurs": 1465.650024,
+   "zeit_zuerich": "19.12.2026 16:45",
+   "zeit_utc": "2026-12-19T15:45:00+00:00",
    "vortag": 1419.209595,
-   "veraenderung_prozent": 3.33,
+   "veraenderung_prozent": 3.27,
    "tageshoch": 1482.860596,
    "tagestief": 1419.226318,
    "hoch_schluss_1j": 2880.821045,
-   "rueckgang_vom_hoch_prozent": 49.1
+   "rueckgang_vom_hoch_prozent": 49.12
   }
  }
 }
