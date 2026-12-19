@@ -1,6 +1,6 @@
 {
- "abgerufen_zuerich": "19.12.2026 05:54",
- "abgerufen_utc": "2026-12-19T04:54:39.731471+00:00",
+ "abgerufen_zuerich": "19.12.2026 11:37",
+ "abgerufen_utc": "2026-12-19T10:37:36.340639+00:00",
  "quelle": "Yahoo Finance (verzoegert)",
  "titel": {
   "SMI": {
@@ -50,8 +50,8 @@
    "zeit_utc": "2026-12-18T16:15:00+00:00",
    "vortag": 129.320007,
    "veraenderung_prozent": 0.57,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 130.580002,
+   "tagestief": 128.979996,
    "hoch_schluss_1j": 135.759995,
    "rueckgang_vom_hoch_prozent": 4.2
   },
@@ -68,8 +68,8 @@
    "zeit_utc": "2026-12-18T16:15:00+00:00",
    "vortag": 37.080002,
    "veraenderung_prozent": 1.13,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 37.529999,
+   "tagestief": 36.93,
    "hoch_schluss_1j": 45.0,
    "rueckgang_vom_hoch_prozent": 16.67
   },
@@ -94,8 +94,8 @@
    "zeit_utc": "2026-12-18T16:15:00+00:00",
    "vortag": 68.519997,
    "veraenderung_prozent": 0.7,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 69.400002,
+   "tagestief": 68.18,
    "hoch_schluss_1j": 88.559998,
    "rueckgang_vom_hoch_prozent": 22.09
   },
@@ -107,10 +107,10 @@
    "zeit_utc": "2026-12-18T16:15:00+00:00",
    "vortag": 664.599976,
    "veraenderung_prozent": 1.47,
-   "tageshoch": null,
-   "tagestief": null,
-   "hoch_schluss_1j": 672.599976,
-   "rueckgang_vom_hoch_prozent": -0.27
+   "tageshoch": 674.599976,
+   "tagestief": 663.599976,
+   "hoch_schluss_1j": 673.0,
+   "rueckgang_vom_hoch_prozent": -0.21
   },
   "Metaplanet": {
    "name": "Metaplanet",
@@ -128,15 +128,15 @@
   "XRP_EUR": {
    "name": "XRP_EUR",
    "ticker": "XRP-EUR",
-   "kurs": 0.7406,
-   "zeit_zuerich": "19.12.2026 05:50",
-   "zeit_utc": "2026-12-19T04:50:00+00:00",
-   "vortag": 0.709259,
-   "veraenderung_prozent": 4.42,
-   "tageshoch": 0.743763,
+   "kurs": 0.7463,
+   "zeit_zuerich": "19.12.2026 11:35",
+   "zeit_utc": "2026-12-19T10:35:00+00:00",
+   "vortag": 0.721406,
+   "veraenderung_prozent": 3.45,
+   "tageshoch": 0.751199,
    "tagestief": 0.721406,
    "hoch_schluss_1j": 2.005008,
-   "rueckgang_vom_hoch_prozent": 63.06
+   "rueckgang_vom_hoch_prozent": 62.78
   },
   "EURCHF": {
    "name": "EURCHF",
@@ -206,41 +206,41 @@
   "Brent": {
    "name": "Brent",
    "ticker": "BZ=F",
-   "kurs": 88.230003,
+   "kurs": 87.800003,
    "zeit_zuerich": "18.12.2026 22:55",
    "zeit_utc": "2026-12-18T21:55:00+00:00",
    "vortag": 89.660004,
-   "veraenderung_prozent": -1.59,
-   "tageshoch": 88.57,
-   "tagestief": 86.639999,
+   "veraenderung_prozent": -2.07,
+   "tageshoch": 90.660004,
+   "tagestief": 88.470001,
    "hoch_schluss_1j": 118.349998,
-   "rueckgang_vom_hoch_prozent": 25.45
+   "rueckgang_vom_hoch_prozent": 25.81
   },
   "Gold": {
    "name": "Gold",
    "ticker": "GC=F",
-   "kurs": 3675.100098,
+   "kurs": 3677.899902,
    "zeit_zuerich": "18.12.2026 22:55",
    "zeit_utc": "2026-12-18T21:55:00+00:00",
    "vortag": 3734.600098,
-   "veraenderung_prozent": -1.59,
+   "veraenderung_prozent": -1.52,
    "tageshoch": 3731.800049,
    "tagestief": 3644.199951,
    "hoch_schluss_1j": 5318.399902,
-   "rueckgang_vom_hoch_prozent": 30.9
+   "rueckgang_vom_hoch_prozent": 30.85
   },
   "Bitcoin_USD": {
    "name": "Bitcoin_USD",
    "ticker": "BTC-USD",
-   "kurs": 46862.628906,
-   "zeit_zuerich": "19.12.2026 05:50",
-   "zeit_utc": "2026-12-19T04:50:00+00:00",
-   "vortag": 44772.535156,
-   "veraenderung_prozent": 4.67,
-   "tageshoch": 47140.5625,
+   "kurs": 46966.269531,
+   "zeit_zuerich": "19.12.2026 11:35",
+   "zeit_utc": "2026-12-19T10:35:00+00:00",
+   "vortag": 45702.828125,
+   "veraenderung_prozent": 2.76,
+   "tageshoch": 47369.988281,
    "tagestief": 45702.730469,
    "hoch_schluss_1j": 96929.328125,
-   "rueckgang_vom_hoch_prozent": 51.65
+   "rueckgang_vom_hoch_prozent": 51.55
   },
   "DAX": {
    "name": "DAX",
@@ -276,8 +276,8 @@
    "zeit_utc": "2026-12-18T20:55:00+00:00",
    "vortag": 24420.179688,
    "veraenderung_prozent": 1.91,
-   "tageshoch": 24897.027344,
-   "tagestief": 24312.744141,
+   "tageshoch": 24897.029297,
+   "tagestief": 24312.740234,
    "hoch_schluss_1j": 27599.789062,
    "rueckgang_vom_hoch_prozent": 9.83
   },
@@ -302,8 +302,8 @@
    "zeit_utc": "2026-12-18T12:15:00+00:00",
    "vortag": 0.518,
    "veraenderung_prozent": 0.0,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 0.518,
+   "tagestief": 0.518,
    "hoch_schluss_1j": 1.32,
    "rueckgang_vom_hoch_prozent": 60.76
   },
@@ -315,8 +315,8 @@
    "zeit_utc": "2026-12-18T16:15:00+00:00",
    "vortag": 85200.0,
    "veraenderung_prozent": 0.82,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 85900.0,
+   "tagestief": 84800.0,
    "hoch_schluss_1j": 128600.0,
    "rueckgang_vom_hoch_prozent": 33.2
   },
@@ -367,8 +367,8 @@
    "zeit_utc": "2026-12-18T16:25:00+00:00",
    "vortag": 787.299988,
    "veraenderung_prozent": -1.28,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 793.5,
+   "tagestief": 772.200012,
    "hoch_schluss_1j": 1920.0,
    "rueckgang_vom_hoch_prozent": 59.52
   },
@@ -380,8 +380,8 @@
    "zeit_utc": "2026-12-18T16:25:00+00:00",
    "vortag": 89.639999,
    "veraenderung_prozent": 1.27,
-   "tageshoch": null,
-   "tagestief": null,
+   "tageshoch": 90.839996,
+   "tagestief": 89.120003,
    "hoch_schluss_1j": 96.080002,
    "rueckgang_vom_hoch_prozent": 5.52
   },
@@ -427,15 +427,15 @@
   "Ethereum_EUR": {
    "name": "Ethereum_EUR",
    "ticker": "ETH-EUR",
-   "kurs": 1457.47998,
-   "zeit_zuerich": "19.12.2026 05:50",
-   "zeit_utc": "2026-12-19T04:50:00+00:00",
-   "vortag": 1337.567993,
-   "veraenderung_prozent": 8.96,
-   "tageshoch": 1467.741089,
+   "kurs": 1466.47998,
+   "zeit_zuerich": "19.12.2026 11:35",
+   "zeit_utc": "2026-12-19T10:35:00+00:00",
+   "vortag": 1419.209595,
+   "veraenderung_prozent": 3.33,
+   "tageshoch": 1482.860596,
    "tagestief": 1419.226318,
    "hoch_schluss_1j": 2880.821045,
-   "rueckgang_vom_hoch_prozent": 49.41
+   "rueckgang_vom_hoch_prozent": 49.1
   }
  }
 }
