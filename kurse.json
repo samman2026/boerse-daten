@@ -1,6 +1,6 @@
 {
- "abgerufen_zuerich": "26.12.2026 06:38",
- "abgerufen_utc": "2026-12-26T05:38:15.913663+00:00",
+ "abgerufen_zuerich": "26.12.2026 13:49",
+ "abgerufen_utc": "2026-12-26T12:49:49.742270+00:00",
  "quelle": "Yahoo Finance (verzoegert)",
  "titel": {
   "SMI": {
@@ -128,15 +128,15 @@
   "XRP_EUR": {
    "name": "XRP_EUR",
    "ticker": "XRP-EUR",
-   "kurs": 0.7484,
-   "zeit_zuerich": "26.12.2026 06:35",
-   "zeit_utc": "2026-12-26T05:35:00+00:00",
-   "vortag": 0.758344,
-   "veraenderung_prozent": -1.31,
+   "kurs": 0.7504,
+   "zeit_zuerich": "26.12.2026 13:45",
+   "zeit_utc": "2026-12-26T12:45:00+00:00",
+   "vortag": 0.763048,
+   "veraenderung_prozent": -1.66,
    "tageshoch": 0.763435,
-   "tagestief": 0.745087,
+   "tagestief": 0.744661,
    "hoch_schluss_1j": 2.005008,
-   "rueckgang_vom_hoch_prozent": 62.67
+   "rueckgang_vom_hoch_prozent": 62.57
   },
   "EURCHF": {
    "name": "EURCHF",
@@ -232,15 +232,15 @@
   "Bitcoin_USD": {
    "name": "Bitcoin_USD",
    "ticker": "BTC-USD",
-   "kurs": 48959.300781,
-   "zeit_zuerich": "26.12.2026 06:35",
-   "zeit_utc": "2026-12-26T05:35:00+00:00",
-   "vortag": 49187.496094,
-   "veraenderung_prozent": -0.46,
+   "kurs": 49196.929688,
+   "zeit_zuerich": "26.12.2026 13:45",
+   "zeit_utc": "2026-12-26T12:45:00+00:00",
+   "vortag": 49856.128906,
+   "veraenderung_prozent": -1.32,
    "tageshoch": 50038.78125,
-   "tagestief": 48758.34375,
+   "tagestief": 48717.707031,
    "hoch_schluss_1j": 96929.328125,
-   "rueckgang_vom_hoch_prozent": 49.49
+   "rueckgang_vom_hoch_prozent": 49.24
   },
   "DAX": {
    "name": "DAX",
@@ -427,15 +427,15 @@
   "Ethereum_EUR": {
    "name": "Ethereum_EUR",
    "ticker": "ETH-EUR",
-   "kurs": 1457.880005,
-   "zeit_zuerich": "26.12.2026 06:35",
-   "zeit_utc": "2026-12-26T05:35:00+00:00",
-   "vortag": 1456.555542,
-   "veraenderung_prozent": 0.09,
+   "kurs": 1468.790039,
+   "zeit_zuerich": "26.12.2026 13:45",
+   "zeit_utc": "2026-12-26T12:45:00+00:00",
+   "vortag": 1479.61438,
+   "veraenderung_prozent": -0.73,
    "tageshoch": 1483.9729,
    "tagestief": 1446.380493,
    "hoch_schluss_1j": 2880.821045,
-   "rueckgang_vom_hoch_prozent": 49.39
+   "rueckgang_vom_hoch_prozent": 49.01
   }
  }
 }
