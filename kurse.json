@@ -1,6 +1,6 @@
 {
- "abgerufen_zuerich": "02.01.2027 06:52",
- "abgerufen_utc": "2027-01-02T05:52:04.182897+00:00",
+ "abgerufen_zuerich": "02.01.2027 14:28",
+ "abgerufen_utc": "2027-01-02T13:28:19.450442+00:00",
  "quelle": "Yahoo Finance (verzoegert)",
  "titel": {
   "SMI": {
@@ -128,15 +128,15 @@
   "XRP_EUR": {
    "name": "XRP_EUR",
    "ticker": "XRP-EUR",
-   "kurs": 0.6814,
-   "zeit_zuerich": "02.01.2027 06:50",
-   "zeit_utc": "2027-01-02T05:50:00+00:00",
-   "vortag": 0.700903,
-   "veraenderung_prozent": -2.78,
+   "kurs": 0.6862,
+   "zeit_zuerich": "02.01.2027 14:25",
+   "zeit_utc": "2027-01-02T13:25:00+00:00",
+   "vortag": 0.691055,
+   "veraenderung_prozent": -0.7,
    "tageshoch": 0.691052,
-   "tagestief": 0.678554,
+   "tagestief": 0.677138,
    "hoch_schluss_1j": 2.005008,
-   "rueckgang_vom_hoch_prozent": 66.02
+   "rueckgang_vom_hoch_prozent": 65.78
   },
   "EURCHF": {
    "name": "EURCHF",
@@ -232,15 +232,15 @@
   "Bitcoin_USD": {
    "name": "Bitcoin_USD",
    "ticker": "BTC-USD",
-   "kurs": 46788.128906,
-   "zeit_zuerich": "02.01.2027 06:50",
-   "zeit_utc": "2027-01-02T05:50:00+00:00",
-   "vortag": 49323.1875,
-   "veraenderung_prozent": -5.14,
+   "kurs": 47101.308594,
+   "zeit_zuerich": "02.01.2027 14:25",
+   "zeit_utc": "2027-01-02T13:25:00+00:00",
+   "vortag": 47345.847656,
+   "veraenderung_prozent": -0.52,
    "tageshoch": 47337.441406,
    "tagestief": 46574.40625,
    "hoch_schluss_1j": 96929.328125,
-   "rueckgang_vom_hoch_prozent": 51.73
+   "rueckgang_vom_hoch_prozent": 51.41
   },
   "DAX": {
    "name": "DAX",
@@ -388,15 +388,15 @@
   "Nvidia": {
    "name": "Nvidia",
    "ticker": "NVDA",
-   "kurs": 134.779999,
+   "kurs": 134.839996,
    "zeit_zuerich": "31.12.2026 21:55",
    "zeit_utc": "2026-12-31T20:55:00+00:00",
    "vortag": 136.669998,
-   "veraenderung_prozent": -1.38,
+   "veraenderung_prozent": -1.34,
    "tageshoch": 136.639999,
    "tagestief": 133.910004,
    "hoch_schluss_1j": 239.240005,
-   "rueckgang_vom_hoch_prozent": 43.66
+   "rueckgang_vom_hoch_prozent": 43.64
   },
   "Apple": {
    "name": "Apple",
@@ -427,15 +427,15 @@
   "Ethereum_EUR": {
    "name": "Ethereum_EUR",
    "ticker": "ETH-EUR",
-   "kurs": 1445.51001,
-   "zeit_zuerich": "02.01.2027 06:50",
-   "zeit_utc": "2027-01-02T05:50:00+00:00",
-   "vortag": 1515.027344,
-   "veraenderung_prozent": -4.59,
+   "kurs": 1453.459961,
+   "zeit_zuerich": "02.01.2027 14:25",
+   "zeit_utc": "2027-01-02T13:25:00+00:00",
+   "vortag": 1467.37207,
+   "veraenderung_prozent": -0.95,
    "tageshoch": 1468.597168,
-   "tagestief": 1439.767212,
+   "tagestief": 1438.987915,
    "hoch_schluss_1j": 2880.821045,
-   "rueckgang_vom_hoch_prozent": 49.82
+   "rueckgang_vom_hoch_prozent": 49.55
   }
  }
 }
